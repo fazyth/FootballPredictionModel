@@ -6,7 +6,7 @@ Predicting football match outcomes (Home Win / Draw / Away Win) using historical
 
 **55% accuracy** on the 2024/25 season (353 matches), compared to 46% if you just always pick the home team.
 
-The model struggles with draws — it only predicted 3 all season. This is a known problem in football prediction; there's no clear signal that separates a close home win from a draw.
+The model struggles with draws, it only predicted 3 all season. This is a known problem in football prediction; there's no clear signal that separates a close home win from a draw.
 
 ## Data
 
